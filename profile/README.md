@@ -9,7 +9,7 @@
 
 ### Open source
 
-- [**Boite**](https://github.com/mtsu-dev/boite) - Desktop workspace for coding agents (Claude Code, Codex, OpenCode and more), also driven from your phone. [boite.mtsu.dev](https://boite.mtsu.dev) · [page](https://mtsu.dev/projects/boite)
+- [**Boite**](https://github.com/mtsu-dev/boite) - Desktop workspace for coding agents (Claude Code, Codex, OpenCode and more), also driven from your phone. [page](https://mtsu.dev/projects/boite)
 - [**fastpick**](https://github.com/mtsu-dev/fastpick) - Terminal picker for coding agents: harness, provider, model and system prompt, then launch. On [crates.io](https://crates.io/crates/fastpick) · [page](https://mtsu.dev/projects/fastpick)
 
 ### Games
